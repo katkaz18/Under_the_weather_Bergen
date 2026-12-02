@@ -1,4 +1,5 @@
 # "Under the Weather?" — analysis code
+Weather has long been hypothesized to influence momentary affect, but evidence from intensive longitudinal designs is limited, particularly in clinical populations characterized by emotional dysregulation. This study, conducted in a city characterized by high rainfall, examined within-person associations between weather and momentary affect and its fluctuations in adults with ADHD, bipolar disorder (BD), borderline personality disorder (BPD), and healthy controls (HC).
 
 ## Order to run
 
